@@ -1,0 +1,87 @@
+================================================================
+  TutorIA de Matemática (BNCC) — LEIA-ME PRIMEIRO
+================================================================
+
+QUAL PLATAFORMA USAR?
+  ✅ VS CODE (ou qualquer editor) + navegador  — ESTE projeto é WEB.
+  ❌ ANDROID STUDIO / emulador de Android      — NÃO funciona.
+
+  Este código é um site (aplicação web em Python + Streamlit).
+  Ele NÃO é um aplicativo de celular (APK). Por isso não abre
+  no Android Studio nem roda em emulador de Android — não
+  existe app Android aqui.
+  O "teste/emulador" é simples: rodar o app no computador e
+  abrir no NAVEGADOR (Chrome/Edge/Firefox), que já serve como
+  "emulador" visual — inclusive dá para ver em um celular de
+  verdade pelo navegador (veja passo 7).
+
+----------------------------------------------------------------
+COMO RODAR NO COMPUTADOR (passo a passo para iniciantes)
+----------------------------------------------------------------
+WINDOWS:
+ 1. Instale o Python: acesse https://www.python.org/downloads
+    e baixe a versão mais recente. IMPORTANTE: na primeira tela
+    da instalação, marque a caixa "Add Python to PATH".
+ 2. Instale o VS Code: https://code.visualstudio.com
+ 3. Extraia o zip: clique com o botão direito em
+    "tutor-ia-matematica-alunos.zip" → "Extrair Tudo...".
+    Anote onde ficou a pasta (ex.: Documentos).
+ 4. No VS Code: menu "Arquivo" (File) → "Abrir Pasta"
+    (Open Folder) → escolha a pasta "tutor-ia-matematica".
+ 5. Abra o terminal DENTRO do VS Code: menu "Terminal" →
+    "Novo Terminal". No terminal, digite (uma linha por vez):
+        python -m venv .venv
+        .venv\Scripts\activate
+        pip install -r requirements.txt
+ 6. Coloque sua chave da OpenAI: copie o arquivo ".env.example"
+    para um novo arquivo chamado ".env" (sem extensão no fim),
+    abra-o e cole sua chave no lugar de "sua-chave-da-openai-aqui".
+ 7. Inicie o app digitando no terminal:
+        streamlit run app.py
+    O app abre sozinho no navegador em http://localhost:8501
+    (o terminal também mostra um "Network URL" — se o computador
+    e o celular estiverem no MESMO Wi-Fi, dá para abrir esse
+    endereço no navegador do celular).
+
+MAC:
+ 1. Instale o Python: https://www.python.org/downloads
+    (ou pelo Terminal: brew install python)
+ 2. Instale o VS Code: https://code.visualstudio.com
+ 3. Extraia o zip (duplo clique) e anote a pasta.
+ 4. No VS Code: File → Open Folder → pasta "tutor-ia-matematica".
+ 5. Terminal do VS Code ("Terminal" → "New Terminal"); digite:
+        python3 -m venv .venv
+        source .venv/bin/activate
+        pip install -r requirements.txt
+ 6. Copie ".env.example" para ".env" e cole sua chave da OpenAI.
+ 7. Rode:
+        streamlit run app.py
+    Abre no navegador em http://localhost:8501 (Network URL =
+    teste no celular pelo mesmo Wi-Fi).
+
+----------------------------------------------------------------
+COMO TESTAR
+----------------------------------------------------------------
+Digite no chat, por exemplo:
+ - "Resolva x^2 - 5x + 6 = 0 explicando cada passo"
+ - "Qual é a derivada de sin(x)*x^2?"
+ - "Quanto é 7 x 8?"  (pergunta "alinhatória": será reenquadrada
+   nos termos da BNCC com rigor matemático)
+
+----------------------------------------------------------------
+PROBLEMAS COMUNS
+----------------------------------------------------------------
+ - "python não é reconhecido" (Windows): o Python não foi
+   adicionado ao PATH → reinstale marcando "Add Python to PATH".
+ - "streamlit não é reconhecido": o ambiente virtual não foi
+   ativado → repita o passo de activate do passo 5.
+ - Erro de chave da API: confira se o arquivo se chama ".env"
+   (não ".env.txt") e se a chave está correta.
+ - Para PARAR o app: clique no terminal e pressione Ctrl + C.
+
+----------------------------------------------------------------
+MODO SEM INSTALAR NADA (nuvem, para os alunos)
+----------------------------------------------------------------
+Publique grátis no Streamlit Community Cloud (passos no README.md):
+o aluno só abre o link https://seuapp.streamlit.app no navegador —
+a chave fica escondida nos Secrets da plataforma.

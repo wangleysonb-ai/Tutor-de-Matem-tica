@@ -1,0 +1,5 @@
+# Versões testadas com o TutorIA — mantenha fixado para evitar quebras
+streamlit==1.68.0
+openai==3.62.2
+sympy==1.14.0
+python-dotenv==1.2.4

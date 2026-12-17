@@ -1,0 +1,9 @@
+# Nunca versione chaves ou segredos
+.env
+*.key
+secrets.toml
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+.venv/
